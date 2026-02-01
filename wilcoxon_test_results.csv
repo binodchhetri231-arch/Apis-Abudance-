@@ -1,0 +1,8 @@
+"variable","tropical_median","temperate_median","W_statistic","p_value","significance"
+"apis_mellifera",164,396,1469411,3.46834083380555e-321,"***"
+"apis_cerana",17,15,560344.5,6.50477105859727e-29,"***"
+"apis_dorsata",6,5,539639,5.27400478008173e-35,"***"
+"apis_florea",3,3,615946,2.18451219326532e-16,"***"
+"apis_andreniformis",3,2,527169.5,1.3151656789224e-39,"***"
+"total_apis",220.5,420,1117471.5,6.35787582971716e-82,"***"
+"total_bees",429,683,1168321.5,1.13449283252208e-106,"***"

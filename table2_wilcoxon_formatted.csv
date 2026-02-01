@@ -1,0 +1,8 @@
+"Species","Tropical (Median)","Temperate (Median)","W Statistic","P-value","Significance"
+"Apis Mellifera",164,396,1469411,"<0.001","***"
+"Apis Cerana",17,15,560344.5,"<0.001","***"
+"Apis Dorsata",6,5,539639,"<0.001","***"
+"Apis Florea",3,3,615946,"<0.001","***"
+"Apis Andreniformis",3,2,527169.5,"<0.001","***"
+"Total Apis",220.5,420,1117471.5,"<0.001","***"
+"Total Bees",429,683,1168321.5,"<0.001","***"

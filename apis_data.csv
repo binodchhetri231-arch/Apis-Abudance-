@@ -1,0 +1,11 @@
+Site_ID,Latitude,Climate_Zone,Plant_Richness,MAP_mm,MAT_C,Functional_Group,Abundance
+1,15.2,Tropical,112,2100,26.5,Foragers,145
+2,12.5,Tropical,98,1850,27.1,Scouts,22
+3,5.1,Tropical,140,2400,25.8,HouseBees,88
+4,52.4,Temperate,35,650,8.2,Foragers,195
+5,55.1,Temperate,28,580,6.5,Scouts,14
+6,60.3,Temperate,22,500,4.1,HouseBees,65
+7,-18.4,Tropical,85,1400,24.2,Foragers,110
+8,51.2,Temperate,42,720,9.1,Foragers,210
+9,58.5,Temperate,15,450,3.2,HouseBees,55
+10,2.5,Tropical,125,2200,26.9,Scouts,30

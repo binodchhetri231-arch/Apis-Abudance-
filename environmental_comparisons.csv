@@ -1,0 +1,6 @@
+"variable","tropical_median","temperate_median","W_statistic","p_value","significance"
+"temperature_mean",25.3,1.9,0,0,"***"
+"precipitation_mean",2014.5,602,294,0,"***"
+"floral_diversity",57.6,45.9,454957.5,8.27298452872852e-64,"***"
+"land_use_intensity",4.2,4.3,783085.5,0.325199122025292,"ns"
+"elevation",278,199,516729,1.47817490281589e-41,"***"
